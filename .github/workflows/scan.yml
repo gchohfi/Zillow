@@ -8,9 +8,7 @@ on:
         required: false
         default: false
         type: boolean
-  schedule:
-    # Piloto: uma vez por dia. O adaptador limita cada rodada a 29 créditos.
-    - cron: "0 12 * * *"
+  # Daily schedule paused by owner request; manual dispatch is unchanged.
 
 concurrency:
   group: orlando-land-scan
